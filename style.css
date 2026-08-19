@@ -50,10 +50,11 @@ button {
   border: none;
   border-radius: 5px;
   color: var(--cor-texto-escuro);
-  padding: 10px;
+  padding: 3px 10px;
   cursor: pointer;
   font-weight: bold;
   width: 110px;
+  height: 66px;
 }
 
 button:hover {
@@ -90,4 +91,17 @@ img {
 .item-price {
   font-weight: bold;
   color: var(--cor-botao-hover)
+}
+
+@media (max-width: 400px) {
+  ul {
+    grid-template-columns: 200px;
+  }
+
+  button {
+  padding: 3px 10px;
+  width: 110px;
+  height: 85px;
+  font-size: 13px;
+}
 }

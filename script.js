@@ -19,7 +19,7 @@ function showAll(productsArray) {
         <li>
             <img src=${product.src} />
             <p>${product.name}</p>
-            <p class="item-price">R$ ${formatCurrenc(product.price)}</p>
+            <p class="item-price">R$ ${formatCurrency(product.price)}</p>
           </li>
     `;
     list.innerHTML = myLi;
@@ -40,7 +40,7 @@ function sumAllItems() {
 
   list.innerHTML = `
         <li>
-            <p>O valor total dos itens é R$ ${formatCurrenc(totalValue)}</p>
+            <p>O valor total dos itens é R$ ${formatCurrency(totalValue)}</p>
         </li>
     `;
 }
